@@ -1,0 +1,25 @@
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner s=new Scanner(System.in);
+	    int usernum;
+		int myNumber=(int)(Math.random()*100);
+		do
+		{
+		   System.out.println("Guess your number(1-100):");
+		    usernum=s.nextInt();
+		   if(usernum==myNumber)
+		   {
+		       System.out.println("WOHoo--- Correctly Guessed");
+		   }
+		   else if(usernum>myNumber)
+		   {
+		       System.out.println("Your Number is too large");
+		   }
+		   else{
+		       System.out.println("your nnumber is too small");
+		   }
+		   }while(usernum>=0);
+	}
+}
